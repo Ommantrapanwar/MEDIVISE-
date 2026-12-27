@@ -2,29 +2,39 @@
 
 AI-assisted healthcare navigation platform for symptom information and nearby doctor discovery.
 
-## Project area
-Open Innovation — a full-stack web application combining a responsive user interface, backend services, secure data storage, authentication, and an AI-powered information assistant.
+## Project Overview
 
-## Planned tech stack
-- Frontend: React.js / Next.js
-- Styling: Tailwind CSS
-- Backend: FastAPI
-- Database: PostgreSQL
-- Authentication: JWT-based authentication
-- AI integration: OpenAI API (informational symptom guidance only)
-- Deployment: Vercel (frontend) and Render (backend)
+Medivise aims to help individuals understand health information and find suitable nearby healthcare professionals through a convenient web platform.
 
-## Core features
-- Symptom information and AI-assisted health guidance
-- Nearby doctor discovery with specialization and ratings
-- Appointment and medical reminders
-- Secure user profiles and preferences
-- Multilingual interface
+## Project Area
 
-## Safety note
-Medivise is a healthcare navigation and information project. AI output is informational only and must not be presented as a medical diagnosis, prescription, or substitute for a qualified healthcare professional. Emergency symptoms should be directed to local emergency services.
+Open Innovation – A full-stack healthcare navigation application combining a responsive user interface, backend services, database storage, authentication, and AI-assisted information features.
 
-## Repository structure
+## Technology Stack
+
+- **Frontend:** React.js
+- **Styling:** Tailwind CSS
+- **Backend:** Node.js + Express.js
+- **Database:** MongoDB Atlas
+- **ODM:** Mongoose
+- **Authentication:** JSON Web Tokens (JWT)
+- **AI Integration:** OpenAI API
+- **Deployment:** Vercel (Frontend) and Render (Backend)
+
+## Core Features
+
+1. AI-assisted symptom information and general health guidance.
+2. Nearby doctor discovery by location, specialization, and ratings.
+3. Appointment and medical reminders.
+4. Secure user profiles and preferences.
+5. Multilingual interface.
+
+## Healthcare Safety
+
+Medivise provides healthcare navigation and general information. AI-generated content is not a diagnosis or prescription and cannot replace qualified medical professionals. Users should consult clinicians for diagnosis and treatment.
+
+## Repository Structure
+
 ```text
 medivise/
 ├── frontend/
@@ -35,5 +45,6 @@ medivise/
 └── README.md
 ```
 
-## Setup — coming soon
-Implementation and setup instructions will be added as development progresses.
+## Development Status
+
+This repository currently contains initial project documentation and folder structure. Application features, API endpoints, database models, and deployment configuration are planned for subsequent development.
